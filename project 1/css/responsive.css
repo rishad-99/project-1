@@ -1,0 +1,77 @@
+@media (min-width: 320px) and (max-width: 576px) {
+  .navbar-toggler {
+    background-color: white;
+  }
+  .navbar-nav {
+    gap: 10px;
+  }
+  #hero h1 {
+    font-size: 42px;
+    line-height: 50px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+  }
+  .arrow {
+    display: none;
+  }
+  .btn_wrapper {
+    display: flex;
+   justify-content: center;
+  }
+  #hero button {
+    font-size: 14px;
+    padding: 10px 22px;
+  }
+  .herobannerimage {
+    width: 100%;
+    margin-top: 20px;
+  }
+  #hero {
+    padding-top: 40px;
+  }
+  #about .icon_disappear {
+    display: none;
+  }
+  .relax {
+    width: 100%;
+    margin: auto;
+  }
+  #about h1 {
+    margin-top: 0px;
+  }
+  #about p {
+    padding-bottom: 20px;
+    text-align: justify;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 767px) {
+  .navbar-toggler {
+    background-color: white;
+  }
+  .navbar-nav {
+    gap: 10px;
+  }
+  #hero h1 {
+    font-size: 42px;
+    line-height: 50px;
+    margin-bottom: 20px;
+  }
+  .arrow {
+    display: none;
+  }
+  .btn_wrapper {
+    display: flex;
+  }
+  #hero button {
+    font-size: 14px;
+    padding: 10px 22px;
+  }
+  .herobannerimage {
+    width: 100%;
+    margin-top: 20px;
+  }
+  #hero {
+    padding-top: 40px;
+  }
+}

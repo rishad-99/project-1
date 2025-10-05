@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #222831;
+}
+.container {
+  max-width: 1248px;
+}
+nav {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px 0px !important;
+}
+.nav-link {
+  font-size: 18px;
+  color: #eeeeee;
+  font-weight: 400;
+  &:hover {
+    color: #eeeeee;
+  }
+}
+.navbar-nav {
+  gap: 48px;
+}
+
+/*============== hero ==============*/
+#hero {
+  padding-top: 163px;
+}
+#hero h1 {
+  font-size: 96px;
+  font-weight: 800;
+  line-height: 96px;
+  color: #eeeeee;
+  margin-bottom: 48px;
+  margin-top: 39px;
+}
+#hero h1 span {
+  color: #00adb5;
+}
+#hero button {
+  font-size: 18px;
+  font-weight: 600;
+  color: #eeeeee;
+  background-color: #00adb5;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 32px;
+  text-shadow: 0 4px 4px rgb(42, 42, 42);
+  margin-right: 24px;
+}
+.arrow {
+  margin-top: 80px;
+}
+/* #hero .herobannerimage {
+
+} */
+
+/*=============== about ==============*/
+#about h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 150%;
+  color: #eeeeee;
+  margin-top: 256px;
+}
+#about h1 span {
+  color: #00adb5;
+}
+#about p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+  color: rgb(238, 238, 238, 0.75);
+}
+.relax {
+  width: 666px;
+  margin-top: 230px;
+  margin-left: 179px;
+}
+.wrapper {
+  position: relative;
+}
+.music {
+  position: absolute;
+  top: 150px;
+}
+.bulb {
+  position: absolute;
+  top: 255px;
+  left: 330px;
+}
+.spiral {
+  margin-top: 50px;
+  margin-left: 100px;
+}
+/* Card section */
+#card_section .card_elements {
+  position: relative;
+}
+.card_bg {
+  width: 100%;
+}
+#card_section .card_elements h2 {
+  color: #eeeeee;
+  position: absolute;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 100%;
+  top: 268px;
+  left: 120px;
+}
+#card_section .card_elements h2 span {
+  color: #00adb5;
+}
+.button_wrapper {
+  position: absolute;
+  top: 380px;
+  left: 120px;
+}
+.button_wrapper button {
+  gap: 16px;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 32px;
+  font-size: 18px;
+  font-weight: 700;
+  background-color: rgba(57, 62, 70, 0.5);
+  color: #eeeeee;
+  &:hover {
+    background-color: #00ADB5;
+    transition: .4s;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.6);
+  }
+}
+.card_wrapper {
+  position: absolute;
+  top: 475px;
+  left: 117px;
+}
+.card_wrapper img {
+  margin-right: 48px;
+}
+
+#contact {
+  background: #222831;
+  display: flex;
+}
+#contact h2 {
+  color: #eeeeee;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 80px;
+  margin-top: 258px;
+  margin-left: 96px;
+}
+#contact h2 span {
+  color: #00ADB5;
+}
+.growth {
+  margin-left: 317px;
+  
+}
+.first_form {
+  display: flex;
+}
